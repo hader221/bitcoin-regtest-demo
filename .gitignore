@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+
+dev_only.key
+bitcoin.conf
+
+encrypted_output/
+decrypted_output/
+.idea/
