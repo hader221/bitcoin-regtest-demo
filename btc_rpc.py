@@ -4,7 +4,6 @@ import requests
 # Import json for JSON formatting
 import json
 
-
 # RPC authentication details
 RPC_USER = "user"
 RPC_PASSWORD = "password"

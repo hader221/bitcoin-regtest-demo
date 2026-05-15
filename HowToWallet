@@ -1,0 +1,12 @@
+1
+cd "C:\Program Files\Bitcoin\daemon"
+bitcoind -regtest
+
+
+
+
+cd "C:\Program Files\Bitcoin\daemon"
+bitcoin-cli -regtest loadwallet wallet2
+bitcoin-cli -regtest -rpcwallet=wallet2 sendtoaddress "ADDRESS" 10
+bitcoin-cli -regtest -rpcwallet=wallet2 generatetoaddress 1 "ADDRESS"
+bitcoin-cli -regtest -rpcwallet=wallet2 getreceivedbyaddress "ADDRESS"

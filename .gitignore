@@ -8,3 +8,4 @@ bitcoin.conf
 encrypted_output/
 decrypted_output/
 .idea/
+*.enc
